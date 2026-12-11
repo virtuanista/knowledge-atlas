@@ -1,10 +1,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <a href="https://virtuanista.github.io/knowledge-atlas/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="Knowledge Atlas: el grafo de OSINT con 3500 fuentes, 21 clusters y 100 subclusters">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="Knowledge Atlas: el grafo de OSINT con 3500 fuentes, 21 clusters y 100 subclusters">
 </a>
 
 <h1 align="center">Knowledge Atlas</h1>
@@ -82,4 +79,4 @@ Código bajo [MIT](LICENSE) © 2026 Pepe Alvar; contenido de terceros bajo las l
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/p/atlas/">Ficha del proyecto</a></p>
